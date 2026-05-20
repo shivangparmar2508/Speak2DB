@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Data source files (DB is committed; CSVs are not)
+/CustomerTable.csv
+/SalesTable.csv
+/TransactionLog.csv
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio temp files
+*.wav
+*.mp3
+response.mp3
